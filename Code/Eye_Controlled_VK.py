@@ -222,7 +222,6 @@ def gui_loop():
 # Start Video Processing and GUI Threads
 # -------------------------------
 # Run the video loop in a separate thread
-print("Gokul")
 video_thread = threading.Thread(target=video_loop)
 video_thread.daemon = True
 video_thread.start()
